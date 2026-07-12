@@ -1,6 +1,6 @@
 # ResiBots - Smart Student Accommodation Finder
 <p align="center">
-  <img src="app/src/main/res/drawable/resibot_logo_reduced_512.png" width="200" alt="ResiBots Logo">
+  <img src="https://github.com/ibexcodes/Resibot/blob/main/bcf9539a-1313-4ff3-ae51-81992c1f5861-2.png" width="200" alt="ResiBots Logo">
 </p>
 
 **ResiBots** is a specialized Android application designed to address the housing challenges faced by students in Gaborone, Botswana. The platform serves as a centralized marketplace where students can find, view, and reserve verified accommodations near their campuses.
